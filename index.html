@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Timetable - Pure HTML</title>
+</head>
+
+<body>
+
+  <table border="2" cellpadding="10" cellspacing="2" align="center" width="85%">
+    <caption>
+      <h2>Weekly Class Timetable - Semester 1</h2>
+    </caption>
+
+    <thead>
+      <tr bgcolor="#7a9c38ff">
+        <th>Day / Time</th>
+        <th>09:00 - 10:00</th>
+        <th>10:00 - 11:00</th>
+        <th>11:00 - 11:15</th>
+        <th>11:15 - 12:15</th>
+        <th>12:15 - 01:15</th>
+        <th>01:15 - 02:00</th>
+        <th>02:00 - 04:00</th>
+      </tr>
+    </thead>
+
+    <tbody align="center">
+      <!-- Monday Schedule -->
+      <tr>
+        <th>Monday</th>
+        <td>Mathematics</td>
+        <td>Physics</td>
+        <!-- Merged cell spanning across all 5 days for Short Break -->
+        <td rowspan="5" bgcolor="#e57d7dff">
+          <b>S<br>H<br>O<br>R<br>T<br><br>B<br>R<br>E<br>A<br>K</b>
+        </td>
+        <td>Computer Science</td>
+        <td>English</td>
+        <!-- Merged cell spanning across all 5 days for Lunch Break -->
+        <td rowspan="5" bgcolor="#de7ff0ff">
+          <b>L<br>U<br>N<br>C<br>H<br><br>B<br>R<br>E<br>A<br>K</b>
+        </td>
+        <td>Physics Lab</td>
+      </tr>
+
+      <!-- Tuesday Schedule -->
+      <tr>
+        <th>Tuesday</th>
+        <td>Computer Science</td>
+        <td>Mathematics</td>
+        <td>Electronics</td>
+        <td>Physics</td>
+        <td>Computer Lab</td>
+      </tr>
+
+      <!-- Wednesday Schedule -->
+      <tr>
+        <th>Wednesday</th>
+        <!-- Merged cell across 2 time slots for a Seminar -->
+        <td colspan="2">Guest Lecture / Technical Seminar</td>
+        <td>Mathematics</td>
+        <td>Electronics</td>
+        <td>Library / Self Study</td>
+      </tr>
+
+      <!-- Thursday Schedule -->
+      <tr>
+        <th>Thursday</th>
+        <td>Physics</td>
+        <td>English</td>
+        <td>Computer Science</td>
+        <td>Mathematics</td>
+        <td>Electronics Lab</td>
+      </tr>
+
+      <!-- Friday Schedule -->
+      <tr>
+        <th>Friday</th>
+        <td>Electronics</td>
+        <td>Computer Science</td>
+        <td>Physics</td>
+        <td>English</td>
+        <td>Sports / Club Activities</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr bgcolor="#d89d9dff">
+        <td colspan="8" align="center">
+          <small>Note: Lab sessions in the afternoon run for 2 consecutive hours. Attendance is mandatory.</small>
+        </td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+
+</html>
